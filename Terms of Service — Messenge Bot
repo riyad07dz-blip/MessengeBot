@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service - Messenge Bot</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 40px; color: #333; background-color: #fff; }
+    h1, h2 { color: #222; }
+  </style>
+</head>
+<body>
+  <h1>Terms of Service</h1>
+  <p><strong>Effective Date:</strong> November 5, 2025</p>
+
+  <h2>1. Acceptance of Terms</h2>
+  <p>By using Messenge Bot (“the Service”), you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree, please do not use the Service.</p>
+
+  <h2>2. Description of the Service</h2>
+  <p>Messenge Bot is an automated chatbot service that interacts with users through Facebook Messenger to provide information, assistance, or entertainment, depending on the bot’s configuration.</p>
+
+  <h2>3. Eligibility</h2>
+  <p>You must be at least 13 years old to use this Service (or older if required by your local laws). By using the Service, you represent that you meet this requirement.</p>
+
+  <h2>4. User Responsibilities</h2>
+  <ul>
+    <li>Do not use the Service for unlawful, harmful, or abusive purposes.</li>
+    <li>Do not attempt to hack, disrupt, or interfere with the Service.</li>
+    <li>You are responsible for any content you send through Messenger.</li>
+  </ul>
+
+  <h2>5. Data Usage</h2>
+  <p>By using the Service, you agree that certain data (such as your Facebook name, profile ID, or message content) may be processed according to our <a href="YOUR_PRIVACY_POLICY_URL" target="_blank">Privacy Policy</a>.</p>
+
+  <h2>6. Service Availability</h2>
+  <p>We strive to provide uninterrupted service, but we do not guarantee 100% uptime or error-free operation. We may suspend or modify the Service without prior notice.</p>
+
+  <h2>7. Limitation of Liability</h2>
+  <p>Messenge Bot and its developers are not liable for any indirect, incidental, or consequential damages arising from your use of the Service.</p>
+
+  <h2>8. Intellectual Property</h2>
+  <p>All content, code, and designs of the Service are the property of Messenge Bot or its licensors and are protected by applicable intellectual property laws.</p>
+
+  <h2>9. Termination</h2>
+  <p>We reserve the right to suspend or terminate access to the Service for users who violate these Terms or misuse the platform.</p>
+
+  <h2>10. Changes to Terms</h2>
+  <p>We may modify these Terms at any time. Updated versions will be posted at this same URL with the new effective date.</p>
+
+  <h2>11. Contact</h2>
+  <p>If you have questions about these Terms, please contact us:</p>
+  <ul>
+    <li><strong>Email:</strong> messengebot.support@example.com</li>
+    <li><strong>App Name:</strong> Messenge Bot</li>
+    <li><strong>Developer:</strong> Abdennacer Hadjaz</li>
+  </ul>
+</body>
+</html>
